@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<style>
+
+/* Navbar Start */
+.navbar .nav-link.active {
+    color: white !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+    color: #4dabf7;
+}
+
+/* Hero Section Start */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: #172554;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.education-section {
+    background: #ffffff;
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f0f7ff, #e6f0ff);
+}
+
+/* Timeline */
+.education-timeline {
+    width: 800px;
+    max-width: 100%;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Vertical Line */
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #dbeafe;
+}
+
+/* Education Item */
+.education-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 35px;
+}
+
+/* Icon Circle */
+.education-dot {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    border: 2px solid #2563eb;
+    border-radius: 50%;
+    color: #2563eb;
+    font-size: 23px;
+    z-index: 2;
+}
+
+/* Card */
+.education-card {
+    flex: 1;
+    margin-left: 30px;
+    padding: 25px 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.education-card:hover {
+    transform: translateY(-5px);
+    border-color: #2563eb;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.10);
+}
+
+/* Year */
+.education-year {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Degree */
+.education-card h3 {
+    color: #172554;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Short Name */
+.education-card h4 {
+    color: #2563eb;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+/* Description */
+.education-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* Start Footer */
+.footer {
+  background: #040b14;
+  color: #fff;
+  padding: 55px 8% 20px;
+  margin-top: 50px;
+}
+.footer-bottom {
+  border-top: 1px solid #24303c;
+  text-align: center;
+  padding-top: 20px;
+  color: #888;
+  font-size: 13px;
+}
+
+.footer-bottom p {
+  margin: 6px 0;
+}
+
+.footer-bottom strong {
+  color: #fff;
+}
+
+
+
+</style>
+
+<body>
+    
+    <!-- Start Nav Bar -->
+    <nav class="navbar navbar-expand-lg bg-black navbar-dark">
+
+    <div class="container">
+
+        <!-- Logo / Name -->
+        <a class="navbar-brand fw-bold" href="#">Sheetal-Mange</a>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                
+                <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+
+                <li class="nav-item"><a class="nav-link active" href="skills.html">Skills</a></li>
+
+                <li class="nav-item"><a class="nav-link active" href="eduaction.html">Education</a></li>
+
+                <li class="nav-item"><a class="nav-link active" href="project.html">Projects</a></li>
+
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+
+
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+<!-- End Nav Bar -->
+
+
+<!-- Education Section -->
+<section id="education" class="education-section py-5">
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="section-title text-center mb-5">
+            <h2 class="section-title">Education</h2>
+            <p class="section-title">My academic journey</p>
+        </div>
+
+        <div class="education-timeline">
+
+            <!-- MCA -->
+            <div class="education-item">
+
+                <div class="education-dot">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </div>
+
+                <div class="education-card">
+
+                    <span class="education-year">
+                        2026 - Present
+                    </span>
+
+                    <h3>Master of Computer Applications</h3>
+
+                    <h4>MCA</h4>
+
+                    <p>
+                        Currently pursuing MCA and developing my
+                        knowledge in software development, programming
+                        and full stack technologies.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- BCA -->
+            <div class="education-item">
+
+                <div class="education-dot">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </div>
+
+                <div class="education-card">
+
+                    <span class="education-year">
+                        2023 - 2026
+                    </span>
+
+                    <h3>Bachelor of Computer Applications</h3>
+
+                    <h4>BCA</h4>
+
+                    <p>
+                        Completed my BCA with a strong foundation in
+                        programming, web development, databases and
+                        software development.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer Start -->
+<footer class="footer">
+
+  <div class="footer-bottom">
+    <p>© 2026 <strong>Sheetal Mange</strong> | All Rights Reserved</p>
+    <p>Designed & Developed by <strong>Sheetal Mange</strong></p>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
